@@ -1,0 +1,213 @@
+#logo {
+    position: relative;
+    left: 80px;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+img{
+    filter: drop-shadow(5px 5px 10px hsl(0, 23%, 94%));
+}
+
+img:hover,  #nav a:hover{
+    filter: drop-shadow(5px 10px 5px hsla(215, 88%, 26%, 0.5));
+    color: rgb(169, 179, 219);
+    transition: 0.3s;
+    
+    
+}
+
+#nav a:hover {
+    color: darkslateblue;
+    background-color: rgb(255, 255, 96);
+}
+
+#nav {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    width: 100%;
+    background-color: rgb(44, 84, 242);
+    padding: 7px;
+    display: flex;
+    flex-direction: row;
+    filter: drop-shadow(5px 5px 10px hsla(215, 88%, 26%, 0.5));
+    
+}
+
+#nav a{
+    /*margin-left: 70px;*/
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    text-shadow: 5px 5px 10px hsla(0, 0%, 0%, 0.5);
+    border: 2px solid hsla(215, 88%, 26%, 0.5);
+    padding: 14px;
+}
+
+#container{
+    margin-top: 20px;
+    margin-left: 165px;
+    
+}
+
+.container {
+    width: 400px;
+    height: 400px;
+    margin-left: 300px;
+    margin-top: 82px;
+    
+}
+
+.container canvas{
+    filter: drop-shadow(5px 5px 10px hsla(215, 88%, 26%, 0.5));
+}
+
+#charts{
+    display: flex;
+    flex-direction: row;
+
+}
+
+
+
+#menu {
+    position: fixed;
+    top: 75px;
+    left: 0px;
+    background-color: rgb(224, 18, 18);
+    width: 220px;
+    overflow: auto;
+    text-align: center;
+    color: white;
+    height: 600px;
+    padding-top: 10px;
+    box-shadow: 5px 5px 15px hsla(0, 0%, 0%, 0.5);
+}
+
+#others{
+    background-color: hsl(215, 88%, 26%);
+    flex-grow: 1;
+    width: 220px;
+    color: black;
+    font-size: 2vh;
+    color: white;
+    box-shadow: 5px 5px 15px hsla(0, 0%, 0%, 0.5);
+    cursor: pointer;
+    text-align: center;
+}
+
+.menuOpt {
+    border: 2px solid hsla(215, 82%, 67%, 0.5);
+    padding-top: 8px;
+    padding-bottom: 8px;
+    background-color: darkblue;
+} 
+
+.menuOpt:hover, .peace button:hover {
+    background-color: rgb(255, 255, 96);
+    box-shadow: 5px 5px 15px hsl(202, 49%, 70%);
+    transition: 0.3s;
+    color: darkslateblue;
+    border-radius: 5px;
+}
+
+.peace {
+    position: relative;
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 60px;
+}
+
+#peaceContainer button{
+    height: 25px;
+    margin-left: 500px;
+    color: white;
+    background-color: darkblue;
+    border-radius: 3px;
+    
+
+}
+
+
+
+#search {
+    margin-left: 680px;
+}
+
+#peaceContainer {
+    position: fixed;
+    top: 75px;
+    left: 300px;
+    overflow: auto;
+    height: 600px;
+    width: 80%;
+}
+
+#incidents th, #incidentsTable td{
+    border-bottom: 2px solid darkblue;
+    border-right: 1px solid darkblue;
+    text-align: center;
+    text-shadow: 2px 3px 3px hsla(0, 0%, 0%, 0.2);
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+
+#incidentsTable td {
+    border-right: 2px;
+    font-weight: lighter;
+    color: darkblue;
+}
+
+#incidentsTable button{
+margin-left: 0px;
+}
+
+
+
+
+#incidentsTable {
+    width: 1000px;
+}
+
+#length {
+    margin-bottom: 30px;
+}
+
+
+hr {
+    border: none; /* Remove the default border */
+    height: 2px; /* Set the thickness */
+    background-color: darkblue; /* Light red color */
+    margin: 20px 0; /* Space above and below */
+}
+
+.type {
+    display: flex;
+    flex-direction: column;
+}
+
+.type input{
+    width: 500px;
+}
+
+#blotter{
+    width: 200px;
+}
+
+.type{
+    margin-left: 50px;
+}
+
+#respondentForm {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 30px;
+}
+
+
